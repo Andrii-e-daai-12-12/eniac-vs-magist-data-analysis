@@ -40,6 +40,8 @@ For the visualization part, we used [Tableau Public](https://public.tableau.com/
 
 The dashboard was designed to make the findings easy to understand and explore, with interactive elements to compare performance and highlight premium-priced products.
 
+![Dashboard](images/dashboard.png)
+
 ## Presentation
 
 Together, we combined our findings and prepared a five-minute presentation. After a rehearsal and feedback from our trainer, we refined the slides using Canva to make the results clear and easy to understand.
