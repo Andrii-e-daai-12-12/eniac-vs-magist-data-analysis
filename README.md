@@ -40,7 +40,7 @@ For the visualization part, we used [Tableau Public](https://public.tableau.com/
 
 The dashboard was designed to make the findings easy to understand and explore, with interactive elements to compare performance and highlight premium-priced products.
 
-![Dashboard](images/dashboard.png)
+You can also find the dashboard [here](https://github.com/Andrii-e-daai-12-12/eniac-vs-magist-data-analysis/blob/main/Magist%20Tech%20Sales%20%26%20Delivery%20Performance.png).
 
 ## Presentation
 
