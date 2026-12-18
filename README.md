@@ -18,7 +18,7 @@ I worked on this project together with:
 - Mi Zhou
 - Hasan Morina
 
-Our trainer was Olga Nowak.
+Our trainer was [Olga Nowak](https://github.com/olganowak).
 
 ## Languages and Libraries Used
 
@@ -30,15 +30,13 @@ Our trainer was Olga Nowak.
 
 We started by exploring the database structure and understanding how the different tables were connected using MySQL.
 
-After the initial exploration, we divided the business questions between the group members. I worked on my assigned questions by writing more detailed [SQL queries](https://github.com/tvogel/datascience-bootcamp/blob/main/01_eniac_magist_case_study/src/business_questions.sql) to analyse the data and find answers relevant to Eniac's expansion plans.
+After the initial exploration, we divided the business questions between the group members. I worked on my assigned questions by writing more detailed SQL queries to analyse the data and find answers relevant to Eniac's expansion plans.
 
-You can also find the [database exploration queries here](https://github.com/tvogel/datascience-bootcamp/blob/main/01_eniac_magist_case_study/src/explore_tables.sql).
+You can also find the [database exploration queries here](https://github.com/Andrii-e-daai-12-12/eniac-vs-magist-data-analysis/blob/main/eniac-vs-magist-data-analysis.sql).
 
 ## Data Visualization
 
-For the visualization part, we used [Tableau Public](https://public.tableau.com/) to present our findings.
-
-We exported data from MySQL into CSV files, including complete tables and query results. These files are available in the project's [data folder](https://github.com/tvogel/datascience-bootcamp/tree/main/01_eniac_magist_case_study/data).
+For the visualization part, we used [Tableau Public](https://public.tableau.com/app/profile/andrii.baranov4468/viz/MagistTechSalesDeliveryPerformance/Overview) to present our findings.
 
 The dashboard was designed to make the findings easy to understand and explore, with interactive elements to compare performance and highlight premium-priced products.
 
@@ -46,7 +44,7 @@ The dashboard was designed to make the findings easy to understand and explore, 
 
 Together, we combined our findings and prepared a five-minute presentation. After a rehearsal and feedback from our trainer, we refined the slides using Canva to make the results clear and easy to understand.
 
-You can find the [final presentation here (PDF)](https://github.com/tvogel/datascience-bootcamp/blob/main/01_eniac_magist_case_study/docs/Eniac-Magist%20data%20analytics.pdf).
+You can find the [final presentation here (PDF)]https://github.com/Andrii-e-daai-12-12/eniac-vs-magist-data-analysis/blob/main/ENIAC%20%20%C3%97%20%20magist.pdf.
 
 ## Key Learnings
 
