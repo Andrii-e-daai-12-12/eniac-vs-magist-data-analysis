@@ -44,7 +44,7 @@ The dashboard was designed to make the findings easy to understand and explore, 
 
 Together, we combined our findings and prepared a five-minute presentation. After a rehearsal and feedback from our trainer, we refined the slides using Canva to make the results clear and easy to understand.
 
-You can find the [final presentation here (PDF)]https://github.com/Andrii-e-daai-12-12/eniac-vs-magist-data-analysis/blob/main/ENIAC%20%20%C3%97%20%20magist.pdf.
+You can find the [final presentation here (PDF)](https://github.com/Andrii-e-daai-12-12/eniac-vs-magist-data-analysis/blob/main/ENIAC%20%20%C3%97%20%20magist.pdf).
 
 ## Key Learnings
 
